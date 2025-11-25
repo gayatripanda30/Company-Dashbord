@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Amelia Jones", "email": "amelia.jones@example.com", "role": "Manager", "status": "active", "lastSeen": "2025-11-20" },
+  { "id": 2, "name": "Liam Smith", "email": "liam.smith@example.com", "role": "Engineer", "status": "inactive", "lastSeen": "2025-11-18" },
+  { "id": 3, "name": "Olivia Brown", "email": "olivia.brown@example.com", "role": "Designer", "status": "active", "lastSeen": "2025-11-22" },
+  { "id": 4, "name": "Noah Wilson", "email": "noah.wilson@example.com", "role": "Support", "status": "active", "lastSeen": "2025-11-19" },
+  { "id": 5, "name": "Emma Davis", "email": "emma.davis@example.com", "role": "Engineer", "status": "inactive", "lastSeen": "2025-11-01" },
+  { "id": 6, "name": "Ava Martinez", "email": "ava.martinez@example.com", "role": "Marketing", "status": "active", "lastSeen": "2025-11-21" }
+]

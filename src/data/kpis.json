@@ -1,0 +1,6 @@
+[
+  { "id": "revenue", "title": "Revenue", "value": "$128,430", "delta": "+6.2%" },
+  { "id": "orders", "title": "Orders", "value": "3,452", "delta": "-1.1%" },
+  { "id": "customers", "title": "Customers", "value": "1,284", "delta": "+3.8%" },
+  { "id": "conversion", "title": "Conversion", "value": "4.7%", "delta": "+0.4%" }
+]
